@@ -18,7 +18,7 @@ You can use the website to generate badges: https://shields.io/
 <img width="55%" align="right" alt="banner" src="https://tmillsdev.ghost.io/content/images/size/w2000/2021/07/mtnLandscape.jpeg" />
 
 - 🗻 I love the outdoors!!
-- 👨🏽‍💻 I used to 🚒 for 12 years but now 💻;
+- 👨🏽‍💻 I used to 🚒 for 13 years but now 💻;
 - 🌱 I’m currently learning AWS Cloud Practitioner; 
 - 🤝 I’m looking to find an engineering role;
 - 🎓 Graduate of Flatiron School;
