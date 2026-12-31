@@ -10,7 +10,7 @@
 - 👨🏽‍💻 I used to 🚒 for 13 years, but now 💻
 - 🏍️ I'm restoring my dad's 1975 Yamaha XS650
 - 💼 I run my own software business, [TMillsDev](https://tmillsdev.com)
-- 🎓 I have a business degree from the University of Georgia and a master's in information systems
+- 🎓 I have a Master of Science in Information Systems from Mississippi State University and a business degree from the University of Georgia
 - 💬 Ask me about anything, I am happy to help
 - 📫 How to reach me: tmillsdev@gmail.com
 
