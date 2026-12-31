@@ -10,7 +10,8 @@
 - 👨🏽‍💻 I used to 🚒 for 13 years, but now 💻
 - 🏍️ I'm restoring my dad's 1975 Yamaha XS650
 - 💼 I run my own software business, [TMillsDev](https://tmillsdev.com)
-- 🎓 I have a Master of Science in Information Systems from Mississippi State University and a business degree from the University of Georgia
+- 🎓 Master of Science in Information Systems, Mississippi State
+- 🎓 Business degree, University of Georgia
 - 💬 Ask me about anything, I am happy to help
 - 📫 How to reach me: tmillsdev@gmail.com
 
@@ -27,6 +28,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
