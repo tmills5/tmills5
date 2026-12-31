@@ -11,7 +11,7 @@
 - 🏍️ I'm restoring my dad's 1975 Yamaha XS650
 - 💼 I run my own software business, [TMillsDev](https://tmillsdev.com)
 - 🎓 Master of Science in Information Systems, Mississippi State
-- 🎓 Business degree, University of Georgia
+- 🎓 Bachelor of Business Administration, University of Georgia
 - 💬 Ask me about anything, I am happy to help
 - 📫 How to reach me: tmillsdev@gmail.com
 
