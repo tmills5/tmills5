@@ -4,7 +4,9 @@ I build software for small businesses, and I check, launch, and look after apps 
 
 I was a firefighter for 13 years before I started building software. Both jobs taught me to stay calm, find the real problem, and fix it.
 
-**[See what I do](https://tmillsdev.com/services)** · **[Tell me what you need](https://tmillsdev.com/contact)** · **[LinkedIn](https://www.linkedin.com/in/tmillsdev/)**
+I have a business degree from the University of Georgia and a master's in information systems, so I look at the business as well as the software.
+
+**[See what I do](https://tmillsdev.com/services)** · **[Tell me what you need](https://tmillsdev.com/contact)** · **[LinkedIn](https://www.linkedin.com/in/tmillsdev/)** · **[Email](mailto:tmillsdev@gmail.com)**
 
 ## How I can help
 
