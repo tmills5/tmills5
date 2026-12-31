@@ -1,4 +1,4 @@
-## Tyson Mills | Full Stack Software Engineer from Mississippi
+## Tyson Mills | Full Stack Software Engineer
 
 [![Website](https://img.shields.io/badge/-tmillsdev.com-1F6FEB?style=flat)](https://tmillsdev.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat)](https://www.linkedin.com/in/tmillsdev/)
